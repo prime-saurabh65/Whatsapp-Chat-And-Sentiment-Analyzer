@@ -112,7 +112,7 @@ Each message is:
 Clone the repository
 
 ```bash
-git clone https://github.com/your-username/whatsapp-chat-analyzer.git
+git clone https://github.com/prime-saurabh65/Whatsapp-Chat-And-Sentiment-Analyzer
 ```
 
 Move into the project directory
